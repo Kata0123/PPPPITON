@@ -1,0 +1,59 @@
+a = int(input("введи число:"))
+b = int(input("введи 2 число:"))
+
+y = input("введи любой оператор")
+
+z = False
+if b == 0:
+    z = True
+
+
+d=["+","-","*","/","//","%","**",">","<",">=","<=","==","!="]
+while y not in d:
+    print( "Неправильный оператор")
+    y = input("введи любой оператор")
+    break
+
+
+
+
+if y in d:
+    if y=="+":
+        print(a+b)
+    elif y=="-":
+        print(a-b)
+    elif y=="*":
+        print(a*b)
+    elif y=="/" and not z != False:
+        print(a/b)
+    elif y=="//" and not z != False:
+        print(a//b)
+    elif y=="%" and not z != False:
+        print(a%b)
+    elif y=="**":
+        print(a**b)
+    elif y=="==":
+        print(a is b)
+    elif y=="!=":
+        print(a is not b)
+    elif y==">":
+        print(a>b)
+    elif y=="<":
+        print(a<b)
+    elif y=="<=":
+        if a < b or a == b:
+            print(True)
+        else:
+            print(False)
+    elif y==">=":
+        if a>b or a==b:
+            print(True)
+        else:
+            print(False)
+
+    else:
+        print ( "ошибка")
+
+
+
+
